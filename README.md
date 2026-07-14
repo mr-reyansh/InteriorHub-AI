@@ -1,21 +1,84 @@
 # InteriorHub AI - Online Interior Design Consultation Platform
 
-A premium SaaS platform connecting homeowners with professional interior designers. Built with a modern, scalable architecture using React, Node.js, and Azure Cloud Services.
+## 🏠 Overview
+InteriorHub-AI is a premium **SaaS platform** that connects homeowners with professional interior designers, powered by AI recommendations. It provides a comprehensive solution for interior design consultation, AI-powered style matching, designer marketplace, and furniture shopping—all in one seamless platform.
 
-## Tech Stack
-- **Frontend**: React 18, Vite, Tailwind CSS, ShadCN UI, Framer Motion, Zustand
-- **Backend**: Node.js, Express, Socket.IO, PDFKit
-- **Database**: Azure SQL Database (mssql)
-- **Cloud Storage**: Azure Blob Storage
-- **Video & Chat**: Azure Communication Services / Socket.IO
-- **Payments**: Stripe
-- **AI Engine**: GPT-4 Vision / Rule-based Hybrid Engine
+## ✨ Key Features
 
-## Project Structure
+### 🤖 **AI-Powered Tools**
+- **AI Style Match**: Get instant interior design recommendations based on your preferences
+- **GPT-4 Vision Integration**: AI-driven design analysis and suggestions
+- **Rule-Based Hybrid Engine**: Intelligent recommendation system
+
+### 👨‍💼 **Designer Marketplace**
+- Browse professional interior designers
+- View designer portfolios and ratings
+- Book consultations directly
+- Real-time chat with designers
+
+### 📅 **Consultation Booking**
+- Schedule appointments with designers
+- Video consultations via Azure Communication Services
+- Chat & notifications system
+
+### 🛍️ **E-Commerce Integration**
+- Curated furniture catalog
+- Product recommendations
+- Stripe payment processing
+- Order management
+
+### 📊 **Dashboard & Analytics**
+- User dashboard (clients, designers, admins)
+- Order tracking
+- Review & rating system
+- Admin analytics
+
+## 🛠️ Tech Stack
+
+### **Frontend**
+- React 18 with Vite
+- Tailwind CSS + ShadCN UI
+- Framer Motion (animations)
+- Recharts (analytics)
+- Zustand (state management)
+- Socket.IO (real-time updates)
+- React Hook Form + Zod (form validation)
+
+### **Backend**
+- Node.js + Express
+- Socket.IO (WebSockets)
+- JWT Authentication
+- Rate Limiting & Security
+
+### **Database & Cloud**
+- Azure SQL Database (MSSQL)
+- Azure Blob Storage
+- Azure Communication Services
+- Stripe Payments
+
+### **Services**
+- OpenAI GPT-4 Vision
+- Email notifications (Nodemailer/Azure)
+- PDF generation (PDFKit)
+- Image processing (Sharp)
+
+## 📁 Project Structure
 - `/frontend` - React application
 - `/backend` - Express API server
 - `/database` - SQL schema and seed scripts
 - `/docs` - Architecture, API, and ER diagrams
+
+## 🎯 Use Cases
+- 🏠 Homeowners looking for interior design inspiration
+- 💼 Professional designers managing client interactions
+- 🛍️ Furniture retailers selling through the platform
+- 👨‍💼 Admins managing the marketplace
+
+## 🚀 Deployment Ready
+- Scalable cloud infrastructure (Azure)
+- Environment-based configuration
+- Security best practices (Helmet, Rate Limiting)
+- Logging & monitoring
 
 ## Setup Instructions
 
